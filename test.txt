@@ -1,6 +1,11 @@
 i'm master
 <<<<<<< HEAD
+<<<<<<< HEAD
 login
 =======
 payments
 >>>>>>> payment
+=======
+payments
+google pay
+>>>>>>> c16509d (google pay)
