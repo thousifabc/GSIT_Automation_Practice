@@ -1,2 +1,6 @@
 i'm master
+<<<<<<< HEAD
 login
+=======
+payments
+>>>>>>> payment
