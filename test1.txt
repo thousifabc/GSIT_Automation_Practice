@@ -1,2 +1,5 @@
 I am master
 
+generate bill
+
+
