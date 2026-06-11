@@ -1,3 +1,9 @@
 I am master
 
+<<<<<<< HEAD
 login
+=======
+generate bill
+
+
+>>>>>>> bill
