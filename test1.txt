@@ -6,4 +6,14 @@ login
 generate bill
 
 
+<<<<<<< HEAD
 >>>>>>> bill
+=======
+rifah
+
+salik
+
+from
+
+mysore
+>>>>>>> bcc6aee (deatil changes)
